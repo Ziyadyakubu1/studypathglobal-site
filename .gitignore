@@ -1,8 +1,2 @@
-# Ignore typical local files
-/vendor/
-/.env
-/.idea/
-/node_modules/
-
-# Composer
-composer.lock
+.DS_Store
+*.log
