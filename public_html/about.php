@@ -11,7 +11,7 @@ include __DIR__ . '/includes/header.php';
                 <div class="col-lg-7">
                     <span class="page-badge">About Study Path Global</span>
                     <h1 class="display-5 fw-bold mb-3">Helping students turn global academic dreams into real opportunities.</h1>
-                    <p class="lead text-muted mb-0">We are a faith-driven international education consultancy committed to guiding students with clarity, strategy, and compassion from the first conversation to the final departure.</p>
+                    <p class="lead text-muted mb-0">Study Path Global Ltd. is an international education consultancy committed to integrity, excellence, and personalized guidance.</p>
                 </div>
                 <div class="col-lg-5">
                     <div class="hero-stat-box">
@@ -31,7 +31,7 @@ include __DIR__ . '/includes/header.php';
                 <div class="section-card p-4 p-lg-5">
                     <span class="page-badge">Our Story</span>
                     <h2 class="display-6 fw-bold mb-3">A consultancy built on purpose, trust, and student success.</h2>
-                    <p class="text-muted">Study Path Global Ltd. was created to make study-abroad guidance more human, more thoughtful, and more effective. We understand that every student’s journey is personal, and we bring both strategy and heart to help them choose the right university, prepare strong applications, and navigate visas and relocation with confidence.</p>
+                    <p class="text-muted">Study Path Global Ltd. is an international education consultancy committed to integrity, excellence, and personalized guidance. We support ambitious students with thoughtful university selection, strong application preparation, and reliable visa planning.</p>
                     <p class="text-muted mb-0">Our mission is to remove uncertainty so students can focus on their future with excitement and assurance.</p>
                 </div>
             </div>
@@ -132,6 +132,47 @@ include __DIR__ . '/includes/header.php';
 <section class="py-5">
     <div class="container">
         <div class="section-heading mb-4" data-aos="fade-up">
+            <span class="page-badge">Our Partners</span>
+            <h2 class="display-6 fw-bold">We work with trusted global education platforms.</h2>
+        </div>
+        <div class="row g-3 partner-grid" data-aos="fade-up">
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="partner-card">
+                    <div class="partner-mark partner-applyboard">AB</div>
+                    <p>ApplyBoard</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="partner-card">
+                    <div class="partner-mark partner-edvoy">EV</div>
+                    <p>Edvoy</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="partner-card">
+                    <div class="partner-mark partner-kc">KC</div>
+                    <p>KC Overseas</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="partner-card">
+                    <div class="partner-mark partner-studygroup">SG</div>
+                    <p>Study Group</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="partner-card">
+                    <div class="partner-mark partner-crizac">CR</div>
+                    <p>Crizac</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="section-heading mb-4" data-aos="fade-up">
             <span class="page-badge">Application Journey</span>
             <h2 class="display-6 fw-bold">A clear, guided path from first enquiry to arrival.</h2>
         </div>
@@ -192,8 +233,9 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="cta-banner" data-aos="fade-up">
             <h2 class="fw-bold mb-3">Ready to begin your journey with a team that truly cares?</h2>
-            <p class="text-muted mb-4">Let’s build your future with clarity, confidence, and the right guidance.</p>
-            <a href="apply.php" class="btn btn-primary rounded-pill px-4">Apply Now</a>
+            <p class="text-muted mb-3">Let’s build your future with clarity, confidence, and the right guidance.</p>
+            <p class="text-muted mb-4 small">Many people won’t fill out a form—they’ll tap WhatsApp immediately.</p>
+            <a href="apply.php" class="btn btn-primary btn-cta rounded-pill px-4">Apply Now</a>
         </div>
     </div>
 </section>

@@ -48,6 +48,10 @@
         </div>
     </div>
 </footer>
+<a href="https://wa.me/2348050000000?text=Hello%20Study%20Path%20Global%2C%20I%20need%20help%20with%20my%20application" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Chat WhatsApp</span>
+</a>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
